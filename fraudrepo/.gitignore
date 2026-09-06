@@ -28,4 +28,15 @@ venv/
 .idea/
 .DS_Store
 *.swp
-*.swo
+*.swo         
+# Local database
+*.db
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
