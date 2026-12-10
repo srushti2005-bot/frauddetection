@@ -13,8 +13,8 @@ import json
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="Fortress AI Fraud Command API",
-    description="Enterprise Fraud Prevention & Spatial Risk Intelligence API",
+   title="Fortress AI - Fraud Detection API",
+    description="Backend API for machine learning-based fraud detection, transaction monitoring, and investigation management.",
     version="1.0.0"
 )
 
